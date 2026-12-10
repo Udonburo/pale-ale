@@ -1,11 +1,13 @@
 # README artwork
 
-The light/dark headers are illustrative artwork. The crossover charts plot all
+The repository README uses `research-header.jpg`, an abstract illustration.
+
+The crossover charts plot all
 17 saved median within-seed stream/direct ratios from the current paper's
 [Table 2](../../../papers/exact-state-ranked-array-rqmc/tables/primal_dual_times.md).
 Lines connect evaluated populations; they are not fitted performance models.
 
-Regenerate from the repository root with Python and matplotlib:
+Run this command from the repository root with Python and matplotlib to regenerate the SVG headers and crossover charts.
 
 ```sh
 python docs/assets/readme/render_assets.py

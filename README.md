@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/header-light.svg">
-  <img src="docs/assets/readme/header-light.svg" alt="pale-ale — Structure. Computation. Evidence. Independent research by Aoi Kawasaki." width="100%">
-</picture>
+<img src="docs/assets/readme/research-header.jpg" alt="pale-ale - Independent research by Aoi Kawasaki." width="100%">
 
 **Quantum memory, exact stochastic simulation, and reproducible studies of learned systems.**
 
@@ -10,7 +6,7 @@ Research and software exploring how computational representations determine
 what we can preserve, measure, and execute efficiently. This repository
 connects papers, computational companions, and interactive work.
 
-[Latest paper](#repeated-quantum-state-generation-from-finite-memory) ·
+[Latest paper](#the-space-cost-of-adaptive-inputs-in-reusable-quantum-hidden-matching) ·
 [Reproduce a result](#reproduce-a-result) ·
 [Publications](publications/README.md) ·
 [Technical reports](#technical-reports) ·
@@ -18,9 +14,24 @@ connects papers, computational companions, and interactive work.
 
 | Selected work | Explore |
 | --- | --- |
-| **Repeated quantum state generation from finite memory** — how long does a quantum memory's space advantage survive repeated requests? | [Preprint and companion on Zenodo](https://doi.org/10.5281/zenodo.24540440) · [Check the certificates](publications/repeated-quantum-state-generation/README.md#check-the-certificates) |
+| **The Space Cost of Adaptive Inputs in Reusable Quantum Hidden Matching** — how does feedback change the space cost of reusable quantum memory? | [Preprint and reproduction on Zenodo](https://doi.org/10.5281/zenodo.25010482) · [GitHub Release](https://github.com/Udonburo/pale-ale/releases/tag/reusable-quantum-hidden-matching-v1.0.0) |
+| **Repeated quantum state generation from finite memory** — how long does a quantum memory's space advantage survive repeated requests? | [Preprint and companion on Zenodo](https://doi.org/10.5281/zenodo.24540440) · [GitHub Release](https://github.com/Udonburo/pale-ale/releases/tag/repeated-quantum-state-generation-v1.0.0) |
 | **Exact State-Ranked Array-RQMC** — execute the same ranked population through algebraic counts; compare the representations and their costs. | [Read the paper](publications/exact-state-ranked-array-rqmc/zenodo/implicit-array-rqmc.pdf) · [Reproduce](#reproduce-a-result) |
 | **Amber** — follow the evidence behind an agent's answer, inspect what changed, and record a human decision. | [Open Amber](https://amber-oversight.vercel.app/) · [Try Studio](https://amber-oversight.vercel.app/studio?sample=legal-hold) |
+
+## The Space Cost of Adaptive Inputs in Reusable Quantum Hidden Matching
+
+Aoi Kawasaki · Author preprint, 9 December 2026 · Version 1.0
+
+A quantum memory repeatedly answers Boolean hidden-matching queries about two
+$n$-bit registers that an external party can overwrite. With $n/2$ crossing
+edges and a fixed per-read error tolerance in $(0,1/2)$, the optimal memory
+over unbounded runs is $\Theta(\log n)$ qubits for fixed operation sequences
+and $\Theta(n)$ when operations can depend on earlier answers. The paper also
+determines how adaptive memory scales with the crossing limit.
+
+[Preprint and reproduction archive on Zenodo](https://doi.org/10.5281/zenodo.25010482) ·
+[GitHub Release](https://github.com/Udonburo/pale-ale/releases/tag/reusable-quantum-hidden-matching-v1.0.0)
 
 ## Repeated quantum state generation from finite memory
 
@@ -35,7 +46,8 @@ it also derives a copy-rate threshold for serving a number of requests per
 site proportional to $m$.
 
 [Read the preprint (PDF)](https://zenodo.org/records/24540440/files/repeated-quantum-state-generation-pra-preprint.pdf) ·
-[Publication record and verification guide](publications/repeated-quantum-state-generation/README.md)
+[Publication record and verification guide](publications/repeated-quantum-state-generation/README.md) ·
+[GitHub Release](https://github.com/Udonburo/pale-ale/releases/tag/repeated-quantum-state-generation-v1.0.0)
 
 ## Exact State-Ranked Array-RQMC
 
@@ -189,6 +201,7 @@ PDF builds on the specified Windows environment.
 
 | Result | Reproduction entry point |
 | --- | --- |
+| Reusable quantum hidden matching | [Download the reproduction ZIP and follow the release instructions](https://github.com/Udonburo/pale-ale/releases/tag/reusable-quantum-hidden-matching-v1.0.0) |
 | Repeated quantum state generation | [Check all 20 rational certificates with Python](publications/repeated-quantum-state-generation/README.md#check-the-certificates) |
 | Exact binary projections for Array-RQMC | [19 tests, three kernels, saved-data regeneration](papers/binary-array-rqmc/repro/README.md) |
 | FP32 structural replay | [Reproduction guide](docs/reproduce_gate12a.md) · [Evidence atlas](docs/gate12a_evidence_atlas.md) |
@@ -202,10 +215,11 @@ can continue to evolve. The local publication catalog can be checked with
 ## Research across the repository
 
 <details>
-<summary>Browse all nine papers and notes · April–November 2026</summary>
+<summary>Browse ten papers and notes · April–December 2026</summary>
 
 | Study | Question and result |
 | --- | --- |
+| [The Space Cost of Adaptive Inputs in Reusable Quantum Hidden Matching](https://doi.org/10.5281/zenodo.25010482) · Dec 2026 | Determine optimal memory for output-adaptive Boolean hidden-matching queries under blind overwrites. |
 | [Repeated quantum state generation from finite memory](publications/repeated-quantum-state-generation/README.md) · Nov 2026 | Characterize indefinite service for finite source families and quantify the costs of repeated requests for a weakly mixed qubit family. |
 | [Exact State-Ranked Array-RQMC](publications/exact-state-ranked-array-rqmc/README.md) · Oct 2026 | Propagate the same ranked population through primal or dual counts; analyze shared work and compare six executors. |
 | [Exact Binary Projections for Array-RQMC](publications/binary-array-rqmc/README.md) · Sep 2026 | Generate the consumed joint binary law directly and maintain state order while preserving finite-seed paths. |
